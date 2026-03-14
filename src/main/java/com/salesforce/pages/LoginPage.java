@@ -10,7 +10,6 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 import java.time.Duration;
 
 public class LoginPage {
-    private WebDriver driver;
     private WebDriverWait wait;
 
     @FindBy(xpath = "//input[@id='username']")
@@ -27,7 +26,6 @@ public class LoginPage {
 
     public LoginPage(WebDriver driver) {
         try {
-            this.driver = driver;
             this.wait = new WebDriverWait(driver, Duration.ofSeconds(10));
             PageFactory.initElements(driver, this);
         } catch (Exception e) {

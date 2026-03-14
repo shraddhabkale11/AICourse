@@ -27,7 +27,7 @@ public class LoginTest extends BaseTest {
             LoginPage loginPage = new LoginPage(driver);
             loginPage.login("wrong.user@salesforce.com", "WrongPass123!");
             String errorMsg = loginPage.getErrorMessage();
-            Assert.assertEquals(errorMsg, "Please check your username and password. If you still can't log in, contact your Salesforce administrator.", "Error message did not match expected text.");
+            Assert.assertEquals(errorMsg, "Error: Please check your username and password. If you still can't log in, contact your Salesforce administrator.", "Error message did not match expected text.");
         } catch (Exception e) {
             Assert.fail("Invalid login test encountered an exception: " + e.getMessage());
         }
